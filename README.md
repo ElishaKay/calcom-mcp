@@ -9,6 +9,10 @@ This project provides a FastMCP server for interacting with the Cal.com API. It 
 - Python 3.8+
 - A Cal.com account and API Key (v2)
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/danielpeter-99-calcom-mcp).
+
 ## Setup
 
 1.  **Clone the repository (if applicable) or download the files.**
